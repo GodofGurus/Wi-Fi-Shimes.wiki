@@ -1,3 +1,4 @@
+<p align="center">
 ### **Figure 1**
 <a href="https://drive.google.com/uc?export=view&id=XXX"><img src="https://drive.google.com/uc?export=view&id=1u_bMN3Gy-WVoK3j-nUyQP-6Gc3oj7VYY" style="width: 500px; max-width: 100%; height: auto" title="Figure (1) " /></a>
 
@@ -15,7 +16,7 @@
 
 ### **Figure 6**
 <a href="https://drive.google.com/uc?export=view&id=XXX"><img src="https://drive.google.com/uc?export=view&id=1hWMJj0U-Fk9ydsYuY9EoKd73m10aE0g3" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
-
+</p>
 
 ### **Description**
 This project relates generally to detecting if WiFi networked camera’s feed is being monitored. More specifically, it’s an alarm system, method and program for detecting the status of the camera feed monitoring. 
